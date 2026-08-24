@@ -1,0 +1,23 @@
+# Archivos de configuración del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración de IDEs
+.idea/
+*.iml
+
+# Archivos de compilación y dependencias
+target/
+build/
+
+# Archivos de logs
+*.log
+
+# Archivos de Maven
+.mvn/
+.settings/
+dependency-reduced-pom.xml
+
+# Informes de pruebas
+cucumber-html-report/
+cucumber-pretty.txt
